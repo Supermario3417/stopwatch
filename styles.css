@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+
+* {
+    font-family: "Orbitron", sans-serif
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgb(22, 22, 22);
+}
+
+.timer-container {
+    text-align: center;
+    padding: 20px;
+    background-color: #363636;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    max-width: 95vw;
+}
+
+.time-display input {
+    width: 90px;
+    margin: 5px;
+    font-size: 1.5rem;
+    text-align: center;
+    background-color: rgb(99, 99, 99);
+    color: white;
+    border: 2px solid yellow;
+
+}
+
+.button-container button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #222222;
+    color: yellow;
+    border: 2px solid yellow;
+    border-radius: 5px;
+}
+
+.button-container button:hover {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: yellow;
+    color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+.endbutton {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: #222222;
+    color: yellow;
+    border: 2px solid yellow;
+    border-radius: 5px;
+}
+
+.endbutton:hover {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    background-color: yellow;
+    color: black;
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+.button-container button:disabled {
+    background-color: black;
+    color: rgb(110, 110, 110);
+    border: 2px solid rgb(110, 110, 110);
+    cursor: not-allowed;
+}
+
+#endMessage {
+    margin-top: 20px;
+    font-size: 40px;
+    color: yellow;
+    display: none;
+}
+
+.hidden {
+    display: none;
+}
+
+#liveTimer {
+    font-size: 2.5rem;
+    color: yellow;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#timeLimitWarning {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 2px solid yellow;
+    background-color: black;
+    color: yellow;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    display: none;
+    z-index: 100;
+    text-align: center;
+}
+
+#resumeBtn.hidden,
+#pauseBtn.hidden,
+#startBtn.hidden {
+    display: none;
+}
+
+#lapsContainer {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-top: 20px;
+    text-align: left;
+    color: white;
+}
+
+#lapsContainer h3 {
+    text-align: center;
+    color: yellow;
+    margin-bottom: 10px;
+}
+
+#lapsList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lapsList li {
+    font-size: 1.1rem;
+    padding: 8px 0;
+    border-bottom: 1px solid #444;
+}
+
+.logoImage {
+    height: 90px;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+}
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: yellow;
+}
+
+/* Scrollbar styles for WebKit browsers */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #363636;
+}
+
+::-webkit-scrollbar-thumb {
+    background: yellow;
+    border-radius: 6px;
+    border: 2px solid #363636;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fff;
+}
+
+/* ===== Responsive Design ===== */
+@media screen and (max-width: 600px) {
+    .timer-container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .time-display input {
+        width: 60px;
+        font-size: 1.2rem;
+        margin: 4px;
+    }
+
+    #liveTimer {
+        font-size: 2rem;
+    }
+
+    .button-container button,
+    .endbutton {
+        width: 100%;
+        padding: 12px;
+        font-size: 1rem;
+        margin: 8px 0;
+    }
+
+    #endMessage {
+        font-size: 32px;
+    }
+
+    #timeLimitWarning {
+        font-size: 0.95rem;
+        padding: 8px 16px;
+    }
+
+    #lapsContainer {
+        max-height: 150px;
+    }
+
+    #lapsList li {
+        font-size: 1rem;
+        padding: 6px 0;
+    }
+
+    .logoImage {
+        height: 60px;
+        top: 10px;
+        left: 10px;
+    }
+
+    footer {
+        font-size: 0.8rem;
+        bottom: 10px;
+        right: 10px;
+    }
+}
